@@ -7,3 +7,12 @@ crash.log
 crash.*.log
 *.tfvars
 *.tfvars.json
+
+aws-laboratorio-1/
+aws-laboratorio-1.zip
+aws-laboratorio-2/
+aws-laboratorio-2/
+
+*.md
+*.blob
+
