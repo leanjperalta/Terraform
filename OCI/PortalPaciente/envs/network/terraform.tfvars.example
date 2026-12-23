@@ -1,0 +1,18 @@
+tenancy_ocid                = "ocid1.tenancy.oc1..<REPLACE_ME>"
+region                      = "sa-saopaulo-1"
+oci_profile                 = "DEFAULT"
+shr_network_compartment_id  = "ocid1.compartment.oc1..<REPLACE_ME>"
+owner_tag                   = "platform-team"
+drg_drp_id                  = "ocid1.drg.oc1..<REPLACE_ME>"
+
+# Load balancers (OCI Certificates service certificate OCIDs)
+lb_prd_certificate_ids = ["ocid1.certificate.oc1..<REPLACE_ME>"]
+lb_dev_certificate_ids = ["ocid1.certificate.oc1..<REPLACE_ME>"]
+
+# Backends: private IPs of the app instances (port 80, weight for weighted round robin)
+lb_prd_backends = [
+  # { ip_address = "172.25.2.x", port = 80, weight = 1 },
+]
+lb_dev_backends = [
+  # { ip_address = "172.25.20.x", port = 80, weight = 1 },
+]

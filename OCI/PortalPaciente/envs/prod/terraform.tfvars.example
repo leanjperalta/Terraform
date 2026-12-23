@@ -1,0 +1,21 @@
+tenancy_ocid       = "ocid1.tenancy.oc1..<REPLACE_ME>"
+region             = "sa-saopaulo-1"
+oci_profile        = "DEFAULT"
+app_compartment_id = "ocid1.compartment.oc1..<REPLACE_ME>"
+app_subnet_id      = "ocid1.subnet.oc1.sa-saopaulo-1.<REPLACE_ME>"
+app_image_id       = "ocid1.image.oc1.sa-saopaulo-1.<REPLACE_ME>"
+owner_tag          = "platform-team"
+osmh_profile_id    = "ocid1.osmhprofile.oc1.sa-saopaulo-1.<REPLACE_ME>"
+
+# Instance pool ipool-prod-ppac-app / autoscaling scal-prd-ppac-app
+app_lb_id             = "ocid1.loadbalancer.oc1.sa-saopaulo-1.<REPLACE_ME>"
+app_pool_min_size     = 1
+app_pool_max_size     = 3
+app_pool_initial_size = 1
+
+# PostgreSQL psql-prd-ppac-db
+db_compartment_id                = "ocid1.compartment.oc1..<REPLACE_ME>"
+db_subnet_id                     = "ocid1.subnet.oc1.sa-saopaulo-1.<REPLACE_ME>"
+db_admin_username                = "<REPLACE_ME>"
+db_admin_password_secret_id      = "ocid1.vaultsecret.oc1.sa-saopaulo-1.<REPLACE_ME>"
+db_admin_password_secret_version = "1"
